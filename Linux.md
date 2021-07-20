@@ -1,7 +1,5 @@
 ## Driver Installation
 
-### Linux
-
 - Driver installation instructions: https://amdgpu-install.readthedocs.io/en/latest/
 - The AMF component can be installed through the package manager:
 
@@ -16,6 +14,3 @@
   yum install amf-amdgpu-pro
   ```
 
-### Windows
-
-- Download and install the driver from https://www.amd.com/en
