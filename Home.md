@@ -9,3 +9,9 @@
 [Linux](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Build%20Linux)
 
 [Windows](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Build%20Windows)
+
+## Encoder Usage Guides
+
+[Rate Control Methods](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Rate%20Control%20Methods)
+
+[Pre-Processing and Pre-Analysis](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/PreProcessing%20and%20PreAnalysis)
