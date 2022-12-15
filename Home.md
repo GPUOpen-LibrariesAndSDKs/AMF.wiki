@@ -17,3 +17,5 @@
 [Pre-Processing and Pre-Analysis](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/PreProcessing%20and%20PreAnalysis)
 
 [AMF Encoder in VLC Media Player](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/VLC%20and%20AMF)
+
+[AMF AV1 Video Encoder](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/AV1%20Encoder)
