@@ -40,9 +40,10 @@ The following lists some advanced coding tools that have been implemented based 
 1. **Scene content detection**, including scene cut, still scene and screen content etc.
 2. **Content adaptive quantization**, which adjusts the block QP based on block complexity for better perceptual quality.
 3. **Temporal adaptive quantization**, which adjusts the block QP based on its relevance to other blocks in the following frames, resulting in better compression efficiency.
-4. **Constant quality quantization**, in which the block QP is decided to produce similar perceptual quality across entire stream with the given bit budget.
-5. **Adaptive miniGOP decision**, which adaptively decides the number of B-frames to be inserted between P-frames. Note that in the current implementation, B-frames are only supported in AVC encoding.
-6. **Search center map generation**, which generates motion maps (typically with large search ranges) to improve the performance of the hardware motion estimation engine.
+4. **Perceptual adaptive quantization**, which adjusts the block QP based on the block complexity.
+5. **Constant quality quantization**, in which the block QP is decided to produce similar perceptual quality across entire stream with the given bit budget. Used when rate control methods such as VBR/HQVBR/HQCBR are enabled.
+6. **Adaptive miniGOP decision**, which adaptively decides the number of B-frames to be inserted between P-frames. Note that in the current implementation, B-frames are only supported in AVC encoding.
+7. **Search center map generation**, which generates motion maps (typically with large search ranges) to improve the performance of the hardware motion estimation engine.
 
 Please refer to the reference section to learn the details on how to enable the above coding tools.
 
