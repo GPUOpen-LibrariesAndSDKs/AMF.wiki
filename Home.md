@@ -10,11 +10,13 @@
 
 [Windows](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Build%20Windows)
 
-## Encoder Usage Guides
+## Encoder / Decoder Usage Guides
 
 [Rate Control Methods](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Rate%20Control%20Methods)
 
 [Pre-Processing and Pre-Analysis](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/PreProcessing%20and%20PreAnalysis)
+
+[AMF HW Acceleration in FFmpeg](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/FFmpeg%20and%20AMF%20HW%20Acceleration)
 
 [AMF Encoder in VLC Media Player](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/VLC%20and%20AMF)
 
