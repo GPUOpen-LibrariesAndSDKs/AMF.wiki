@@ -18,6 +18,8 @@
 
 [AMF HW Acceleration in FFmpeg](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/FFmpeg%20and%20AMF%20HW%20Acceleration)
 
+[Build FFmpeg with AMF Support](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Build%20FFmpeg%20with%20AMF%20Support)
+
 [AMF Encoder in VLC Media Player](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/VLC%20and%20AMF)
 
 [AMF AV1 Video Encoder](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/AV1%20Encoder)
