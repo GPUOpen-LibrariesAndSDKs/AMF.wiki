@@ -1,6 +1,6 @@
 #### Advanced Micro Devices
 
-# AMF Encoder and Decoder in FFMPEG
+# AMF HW Acceleration in FFmpeg
 
 #### Usage Guide
 
