@@ -101,6 +101,9 @@ The tables below list all parameter names, value types, available values, and de
 | aspect								| int		|																																			| Frame aspect  (default 0)																							|
 | qmin									| int		|																																			| Minimum QP value (from -1 to 51) (default -1, reserved for internal use)											|
 | qmax									| int		|																																			| Maximum QP value (from -1 to 51) (default -1, reserved for internal use)											|
+| maxrate								| int		|																																			| Maximum bitrate (in bits/s). Used for VBV together with bufsize. 													|
+| r										| decimal	|																																			| Set frame rate (Hz value, fraction or abbreviation).																|
+| bufsize								| int		|																																			| Set ratecontrol buffer size (in bits).																			|
 | b										| int		|																																			| Target bitrate (default 2M)																						|
 | g										| int		|																																			| Frame number in Group of Pictures (default 250)																	|
 | slices								| int		|																																			| Slice number within a frame (default 1)																			|
@@ -167,6 +170,10 @@ The tables below list all parameter names, value types, available values, and de
 | max_qp_p                              | int       |                                                                                                                                           | Max quantization parameter for P-frame  (from -1 to 51) (default -1)                                              |
 | qp_i									| int		|																																			| Quantization Parameter for I-Frame (from -1 to 51) (default -1, reserved for internal use)						|
 | qp_p									| int		|																																			| Quantization Parameter for P-Frame (from -1 to 51) (default -1, reserved for internal use)						|
+| maxrate								| int		|																																			| Maximum bitrate (in bits/s). Used for VBV together with bufsize. 													|
+| r										| decimal	|																																			| Set frame rate (Hz value, fraction or abbreviation).																|
+| bufsize								| int		|																																			| Set ratecontrol buffer size (in bits).																			|
+| b										| int		|																																			| Target bitrate (default 2M)																						|
 | frame_skipping						| boolean	| true, false																																| Rate Control Based Frame Skip (default false)																		|
 | refs									| int		|																																			| Reference frame number (default -1, reserved for internal use)													|
 | aspect								| int		|																																			| Frame aspect  (default 0)																							|
@@ -218,6 +225,10 @@ The tables below list all parameter names, value types, available values, and de
 | max_qp_p                              | int       |                                                                                                                                                                               | Max quantization parameter for P-frame (from -1 to 255) (default -1)                                              |
 | qp_i									| int		|																																			                                    | Quantization Parameter for I-Frame (from -1 to 51) (default -1, reserved for internal use)						|
 | qp_p									| int		|																																			                                    | Quantization Parameter for P-Frame (from -1 to 51) (default -1, reserved for internal use)						|
+| maxrate								| int		|																																												| Maximum bitrate (in bits/s). Used for VBV together with bufsize. 													|
+| r										| decimal	|																																												| Set frame rate (Hz value, fraction or abbreviation).																|
+| bufsize								| int		|																																												| Set ratecontrol buffer size (in bits).																			|
+| b										| int		|																																												| Target bitrate (default 2M)																						|
 | frame_skipping						| boolean	| true, false																																                                    | Rate Control Based Frame Skip (default false)																		|
 | align                                 | enum      | 64x16 <br> 1080p <br> none                                                                                                                                                    | alignment mode (default none)                                                                                     |
 | refs									| int		|																																			                                    | Reference frame number (default -1, reserved for internal use)													|
@@ -541,8 +552,8 @@ ffmpeg -i input.mp4 -c:v h264_amf -quality balanced -preanalysis true -pa_taq_mo
 
 Values for setting “pa_taq_mode”:
 
-- 1: Use hardware resource to calculate the temporal correlation. Using a value of “1” generally improves the image quality, but at the cost of a decrease in encoding speed.
-- 2: Use shader resource to calculate the temporal correlation. Using a value of “2” generally improves the image quality, but at the cost of a decrease in frame rate when playing games simultaneously.
+- 1: Use shader resource to calculate the temporal correlation. Using a value of “1” generally improves the image quality, but at the cost of a decrease in frame rate when playing games simultaneously.
+- 2: Use hardware resource to calculate the temporal correlation. Using a value of “2” generally improves the image quality, but at the cost of a decrease in encoding speed.
 
 
 ### -pa_high_motion_quality_boost_mode
