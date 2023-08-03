@@ -65,6 +65,8 @@ Hardware decoding via DX9
 ffmpeg -hwaccel dxva2 -i input.mkv output.yuv
 ```
 
+**Note:** Currently AMD hardware doesn’t support **AV1 elementary stream decoding via DX9**. So, this command line is not applicable for AV1 bitstream as input.
+
 Hardware decoding via DX11
 
 ```
@@ -144,6 +146,8 @@ Use DX9 hardware decoder
 ffmpeg -hwaccel dxva2 -hwaccel_output_format dxva2_vld -i input.mkv -c:v av1_amf output.mp4
 ```
 
+**Note:** Currently AMD hardware doesn’t support **AV1 elementary stream decoding via DX9**. So, this command line is not applicable for AV1 bitstream as input.
+
 Use DX11 hardware decoder
 
 ```
@@ -170,15 +174,19 @@ The default software decoder corresponding to the elementary video stream will b
 
 Scaling is a very common operation in transcoding. It is done through video filter in FFmpeg.
 
-1.	**Hardware decode and hardware encode with scaling**
+**1.	Hardware decode and hardware encode with scaling**
 
 ```
+ffmpeg -hwaccel dxva2 -i input.mkv  -vf scale=1280x720 -c:v h264_amf output.mp4
+
 ffmpeg -hwaccel d3d11va -i input.mkv  -vf scale=1280x720 -c:v h264_amf output.mp4
 ```
 
 If filter parameters are used in transcoding, users can’t set `hwaccel_output_format` parameters. In fact, the filter processing is finished in the CPU in the above example.
 
-2.	**Software decode and hardware encode with scaling**
+**Note:** Currently AMD hardware doesn’t support **AV1 elementary stream decoding via DX9**. So, this command line with parameter “-hwaccel dxva2” is not applicable for AV1 bitstream as input.
+
+**2.	Software decode and hardware encode with scaling**
 
 In the following command line, both decoding and scaling are done via the CPU, and encoding is done via the GPU. 
 
