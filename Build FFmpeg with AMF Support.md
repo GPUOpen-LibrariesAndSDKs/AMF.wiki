@@ -142,18 +142,20 @@ To compile FFmpeg under Windows operating system, we use two typical compilers.
 
 ### 3.2 Using the MSVC Compiler
 
-1. Install MSYS2 from http://msys2.github.io. Suppose installed at C:\msys64
-2. Run C:\msys64\mingw64.exe, which will launch “MSYS2 MinGW x64 Prompt”
-3. In the MSYS2 MinGW x64 Prompt, install all supporting packages
+1. Install Microsoft Visual Studio 2022 from https://visualstudio.microsoft.com/vs/
+
+2. Install MSYS2 from http://msys2.github.io. Suppose installed at C:\msys64
+3. Run C:\msys64\mingw64.exe, which will launch “MSYS2 MinGW x64 Prompt”
+4. In the MSYS2 MinGW x64 Prompt, install all supporting packages
 
    ```
    pacman -S make pkgconf diffutils nasm git
    ```
 
-4. Inside your Windows Environment variables, add `“C:\msys64\mingw64\bin”` to the “Path” of “User variables for username”, here “username” should be replaced by the actual user of current Windows
-5. Create an “AMF” directory in the MSYS2 system include path **"C:\msys64\usr\local\include\amd"**. 
-6. Download AMD AMF from https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git . Copy the contents of AMF/amf/public/include/ to the above “AMF” directory.
-7. Install Microsoft Visual Studio 2022 from https://visualstudio.microsoft.com/vs/
+5. Inside your Windows Environment variables, add `“C:\msys64\mingw64\bin”` to the “Path” of “User variables for username”, here “username” should be replaced by the actual user of current Windows
+6. Create an “AMF” folder in the directory in the MSYS2 system include path **"C:\msys64\usr\local\include\"**.
+7. Download AMD AMF from https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git . Copy the contents of AMF/amf/public/include/ to the above “AMF” directory.
+
 8. In the Windows “Start” menu, from “Visual Studio 2022” run “x64 Native Tools Command Prompt for VS 2022”
 9. In the “x64 Native Tools Command Prompt for VS 2022” prompt,
 
@@ -176,7 +178,7 @@ To compile FFmpeg under Windows operating system, we use two typical compilers.
     ```
     cd ffmpeg
    
-    ./configure --enable-amf --extra-cflags=-I/usr/local/include/amd –toolchain=msvc
+    ./configure --extra-cflags=-I/usr/local/include --toolchain=msvc --enable-amf
     ```
 
 12. Make
@@ -185,4 +187,4 @@ To compile FFmpeg under Windows operating system, we use two typical compilers.
     make -j
     ```
 
-13. The binary files are built in the ffmpeg folder
+13. The binary files are built in the ffmpeg folder.
