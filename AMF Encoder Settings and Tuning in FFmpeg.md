@@ -208,10 +208,10 @@ The tables below list all parameter names, value types, available values, and de
 
 | Parameter Name						| Value Type| Values																																	                                    | Description																										|
 | :------------------------------------ | :-------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------- |
-| usage									| enum		| transcoding <br> ultralowlatency <br> lowlatency <br> webcam <br> high_quality															                                    | Encoder Usage (default transcoding)																				|
+| usage									| enum		| transcoding <br> lowlatency																												                                    | Encoder Usage (default transcoding)																				|
 | profile								| enum		| main                                                          																			                                    | Profile (default main)																							|
 | level									| enum		| auto<br>2.0<br>2.1<br>2.2<br>2.3<br>3.0<br>3.1<br>3.2<br>3.3<br>4.0<br>4.1<br>4.2<br>4.3<br>5.0<br>5.1<br>5.2<br>5.3<br>6.0<br>6.1<br>6.2<br>6.3<br>7.0<br>7.1<br>7.2<br>7.3  | Profile Level (default auto)																						|
-| quality								| enum		| speed <br> balanced <br> quality																											                                    | Quality Preference (default speed)																				|
+| quality								| enum		| speed <br> balanced <br> quality <br> high_quality																															| Quality Preference (default speed)																				|
 | rc									| enum		| cqp <br> cbr <br> vbr_peak <br> vbr_latency <br> qvbr <br> hqvbr <br> hqcbr																                                    | Rate Control Method (default -1, reserved for internal use)														|
 | qvbr_quality_level					| int		|																																			                                    | Sets the QVBR quality level (from -1 to 51) (default -1, reserved for internal use)								|
 | header_insertion_mode                 | enum      | none <br> gop <br> idr                                                                                                                                                        | Sets the header insertion mode (default none)                                                                     |
