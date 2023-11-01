@@ -233,8 +233,8 @@ The tables below list all parameter names, value types, available values, and de
 | align                                 | enum      | 64x16 <br> 1080p <br> none                                                                                                                                                    | alignment mode (default none)                                                                                     |
 | refs									| int		|																																			                                    | Reference frame number (default -1, reserved for internal use)													|
 | aspect								| int		|																																			                                    | Frame aspect  (default 0)																							|
-| qmin									| int		|																																			                                    | Minimum QP value (from -1 to 51, 0 is not allowed) (default -1, reserved for internal use)											|
-| qmax									| int		|																																			                                    | Maximum QP value (from -1 to 51, 0 is not allowed) (default -1, reserved for internal use)											|
+| qmin									| int		|																																			                                    | Minimum QP value (from -1 to 255, 0 is not allowed) (default -1, reserved for internal use)											|
+| qmax									| int		|																																			                                    | Maximum QP value (from -1 to 255, 0 is not allowed) (default -1, reserved for internal use)											|
 | b										| int		|																																			                                    | Target bitrate (default 2M)																						|
 | g										| int		|																																			                                    | Frame number in Group of Pictures (default 250)																	|
 | slices								| int		|																																			                                    | Slice number within a frame (default 1)																			|
