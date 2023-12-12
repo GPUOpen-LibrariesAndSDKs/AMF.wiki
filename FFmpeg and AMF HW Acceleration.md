@@ -158,6 +158,17 @@ The parameter `hwaccel_output_format` will specify the raw data (YUV) format aft
 
 To avoid raw data copy between GPU memory and system memory, use `-hwaccel_output_format dxva2_vld` when using DX9 and use `-hwaccel_output_format d3d11` when using DX11. This will improve transcoding speed greatly. **This is the best setting we recommend for transcoding.**
 
+When **using AV1 as the source elementary stream type**, with hardware acceleration, additional support for hardware surfaces is required in the **transcoding case**. This is achieved by adding the `extra_hw_frames` parameter.
+
+```
+ffmpeg -hwaccel dxva2 -hwaccel_output_format dxva2_vld -extra_hw_frames 10 -i input_av1_source.mkv -c:v av1_amf output.mp4
+```
+
+```
+ffmpeg -hwaccel d3d11va -hwaccel_output_format d3d11 -extra_hw_frames 10 -i input_av1_source.mkv -c:v hevc_amf output.mp4
+```
+
+
 
 ### 4.2 Software Decode and Hardware Encode
 
