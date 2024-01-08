@@ -280,7 +280,7 @@ All AMF interfaces have a corresponding smart pointer defined – following the 
 
 This diagram illustrates the interface hierarchy of AMF interfaces. 
 
-![interface hierarchy of AMF interfaces](images\interface_hierarchy_of_AMF_interfaces.png "Title is optional")
+![interface hierarchy of AMF interfaces](images/interface_hierarchy_of_AMF_interfaces.png "Title is optional")
 
 
 Please note that this is not an exhaustive list of all AMF interfaces, as there are many more. However, the interfaces depicted here are the most significant and fundamental ones that would be utilized for any task involving AMF. These interfaces can be classified into several categories, including data representation (such as buffers, surfaces, and textures), property storage, components, and contexts. We will explore each group in more detail in the following part.
@@ -550,7 +550,7 @@ public:
 
 In the previous AMF ecosystem diagram, we can see that there can be many ways to use AMF. In this code example, we will provide a complete encoder example using the path marked along the red line.
 
-![AMF encoder block path](images\amf_encoder_block_path.png "Title is optional")
+![AMF encoder block path](images/amf_encoder_block_path.png "Title is optional")
 
 
 The Frameworks AMD Native C/C++ code can be visited at:
@@ -571,7 +571,7 @@ Based on AMF, developing a video encoder application involves four fundamental s
 
 The following diagram shows the basic workflow for using AMF.
 
-![Encoder basic workflow for using AMF](images\encoder_basic_workflow_for_using_AMF.png "Title is optional")
+![Encoder basic workflow for using AMF](images/encoder_basic_workflow_for_using_AMF.png "Title is optional")
 
 
 ### 5.2 Step by step code samples
@@ -775,7 +775,7 @@ The performance of a video encoder is a key technical factor. In the above secti
 The following diagram illustrates the asynchronous synchronous model of this sample encoder.
 
 
-![Asynchronous model of sample encoder](images\asynchronous_model_encoder.png "Title is optional")
+![Asynchronous model of sample encoder](images/asynchronous_model_encoder.png "Title is optional")
 
 1. Declaration of Thread Class
 
@@ -824,7 +824,7 @@ The following diagram illustrates the synchronous model of this sample encoder.
 Synchronous mode may appear straightforward, but this apparently simple model can become complex when the number of output samples does not match the number of input samples, as in the case of frame rate conversion. Additionally, the hardware block represented by the component may have internal buffering with limited depth, which could result in SubmitInput failures. This situation would require additional logic to manage input buffering while continuing to request output.
 
 
-![Synchronous model of sample encoder](images\synchronous_model_encoder.png "Title is optional")
+![Synchronous model of sample encoder](images/synchronous_model_encoder.png "Title is optional")
 
 
 
