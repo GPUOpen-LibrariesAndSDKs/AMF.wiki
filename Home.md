@@ -12,6 +12,8 @@
 
 ## Encoder / Decoder Usage Guides
 
+[Practical Guide for Video CODEC Encoder App Developers](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Guide%20for%20Video%20CODEC%20Encoder%20App%20Developers)
+
 [Rate Control Methods](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Rate%20Control%20Methods)
 
 [Pre-Processing and Pre-Analysis](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/PreProcessing%20and%20PreAnalysis)
