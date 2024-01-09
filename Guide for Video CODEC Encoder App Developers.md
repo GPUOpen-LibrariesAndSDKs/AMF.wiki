@@ -356,16 +356,16 @@ The key distinction is that `Interop()` works solely within GPU memory, while `C
 class AMFData : public AMFPropertyStorage
 {
 public:
-	……
+    ……
     virtual AMF_RESULT Duplicate(AMF_MEMORY_TYPE type, AMFData** ppData) = 0;	
     virtual AMF_RESULT Convert(AMF_MEMORY_TYPE type) = 0;
     virtual AMF_RESULT Interop(AMF_MEMORY_TYPE type) = 0;
-	virtual AMF_DATA_TYPE   GetDataType()=0;
-	virtual void            SetPts(amf_pts pts)=0;
-	virtual amf_pts         GetPts()=0;
-	virtual void            SetDuration(amf_pts duration)=0;
-	virtual amf_pts         GetDuration()=0;
-	……
+    virtual AMF_DATA_TYPE   GetDataType()=0;
+    virtual void            SetPts(amf_pts pts)=0;
+    virtual amf_pts         GetPts()=0;
+    virtual void            SetDuration(amf_pts duration)=0;
+    virtual amf_pts         GetDuration()=0;
+    ……
 };
 ```
 
@@ -425,14 +425,14 @@ In addition, by leveraging the [AMFPropertyStorage](#43-amf-property-storage) in
 class AMFSurface : public AMFData
 {
 public:
-	……
-	virtual AMF_SURFACE_FORMAT GetFormat() = 0;
-	virtual amf_size       GetPlanesCount() = 0;
-	virtual AMFPlane*      GetPlaneAt(amf_size index) = 0;
-	virtual AMFPlane*      GetPlane(AMF_PLANE_TYPE type) = 0;
-	virtual AMF_FRAME_TYPE GetFrameType() = 0;
-	virtual void           SetFrameType(AMF_FRAME_TYPE type) = 0;
-   ……
+    ……
+    virtual AMF_SURFACE_FORMAT GetFormat() = 0;
+    virtual amf_size       GetPlanesCount() = 0;
+    virtual AMFPlane*      GetPlaneAt(amf_size index) = 0;
+    virtual AMFPlane*      GetPlane(AMF_PLANE_TYPE type) = 0;
+    virtual AMF_FRAME_TYPE GetFrameType() = 0;
+    virtual void           SetFrameType(AMF_FRAME_TYPE type) = 0;
+    ……
 };
 ```
 
@@ -451,17 +451,17 @@ On the other hand, for interleaved image formats, the image is stored as a singl
 class AMFPlane : public AMFInterface
 {
 public:
-	……
-	virtual AMF_PLANE_TYPE      GetType() = 0;
-	virtual void*               GetNative() = 0;
-	virtual amf_int32           GetPixelSizeInBytes() = 0;
-	virtual amf_int32           GetOffsetX() = 0;
-	virtual amf_int32           GetOffsetY() = 0;
-	virtual amf_int32           GetWidth() = 0;
-	virtual amf_int32           GetHeight() = 0;
-	virtual amf_int32           GetHPitch() = 0;
-	virtual amf_int32           GetVPitch() = 0;
-	……
+    ……
+    virtual AMF_PLANE_TYPE      GetType() = 0;
+    virtual void*               GetNative() = 0;
+    virtual amf_int32           GetPixelSizeInBytes() = 0;
+    virtual amf_int32           GetOffsetX() = 0;
+    virtual amf_int32           GetOffsetY() = 0;
+    virtual amf_int32           GetWidth() = 0;
+    virtual amf_int32           GetHeight() = 0;
+    virtual amf_int32           GetHPitch() = 0;
+    virtual amf_int32           GetVPitch() = 0;
+    ……
 };
 ```
 
@@ -485,11 +485,11 @@ class AMFContext : public AMFPropertyStorage
         virtual AMF_RESULT          LockDX9() = 0;
         virtual AMF_RESULT          UnlockDX9() = 0;
         // DX11
-		……   
+        ……   
         // OpenCL
-		……   
+        ……   
         // OpenGL
-		……   
+        ……   
         // Allocation
         virtual AMF_RESULT          AllocBuffer() = 0;
         virtual AMF_RESULT          AllocSurface() = 0;
@@ -498,7 +498,7 @@ class AMFContext : public AMFPropertyStorage
         virtual AMF_RESULT          CreateBufferFromHostNative() = 0;
         virtual AMF_RESULT          CreateSurfaceFromHostNative() = 0;
         virtual AMF_RESULT          CreateSurfaceFromDX9Native() = 0;
-		……   
+        ……   
 ```
 
 With the extension of the [AMFPropertyStorage](#43-amf-property-storage) interface, `AMFContext` objects gain the capability to store additional properties dynamically. These properties can be used to attach custom metadata, configuration settings, or any other relevant information to the `AMFContext` object.
@@ -535,13 +535,13 @@ AMFComponent uses factory design pattern. All AMF components are created using t
 class AMFComponent : public AMFPropertyStorageEx
 {
 public:
-	……   
-	virtual AMF_RESULT  Init(AMF_SURFACE_FORMAT format, amf_int32 width, amf_int32 height) = 0;
-	virtual AMF_RESULT  Terminate() = 0;
-	virtual AMF_RESULT  SubmitInput(AMFData* pData) = 0;
-	virtual AMF_RESULT  QueryOutput(AMFData** ppData) = 0;
-	virtual AMFContext* GetContext() = 0;
-	……   
+    ……
+    virtual AMF_RESULT  Init(AMF_SURFACE_FORMAT format, amf_int32 width, amf_int32 height) = 0;
+    virtual AMF_RESULT  Terminate() = 0;
+    virtual AMF_RESULT  SubmitInput(AMFData* pData) = 0;
+    virtual AMF_RESULT  QueryOutput(AMFData** ppData) = 0;
+    virtual AMFContext* GetContext() = 0;
+    ……
 }
 ```
 
