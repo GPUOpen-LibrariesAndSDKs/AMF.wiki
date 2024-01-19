@@ -65,7 +65,7 @@ a result of AMD providing the Software to you.
 - [4 Transcoding](#4-transcoding)
 - [5 Conclusion](#5-conclusion)
 - [6 Glossary of Acronyms](#6-glossary-of-acronyms)
-- [7 Annex: SAV Interfaces](#7-annex:-sav-interfaces)
+- [7 Annex: SAV Interfaces](#7-annex-sav-interfaces)
 
 
 ## 1 Outline
