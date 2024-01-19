@@ -27,3 +27,5 @@
 [AMF Encoder in VLC Media Player](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/VLC%20and%20AMF)
 
 [AMF AV1 Video Encoder](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/AV1%20Encoder)
+
+[Smart Access Video Primer](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Smart%20Access%20Video%20Primer)
