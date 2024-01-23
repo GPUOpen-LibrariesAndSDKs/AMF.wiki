@@ -72,7 +72,7 @@ a result of AMD providing the Software to you.
 
 We introduce SmartAccess Video (SAV) which parallelizes video decoding
 and encoding operations in systems with multiple instances of AMD’s
-hardware media coding engines, branded as Video Coding Next (VCN. These
+hardware media coding engines, branded as Video Coding Next (VCN). These
 systems can take the form of an APU or a dGPU with multiple VCN
 instances; or a pairing of an APU plus one or more dGPUs, each with one
 or more VCNs. The total number of VCNs in a system influences the
