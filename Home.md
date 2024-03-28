@@ -29,3 +29,7 @@
 [AMF AV1 Video Encoder](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/AV1%20Encoder)
 
 [Smart Access Video Primer](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Smart%20Access%20Video%20Primer)
+
+## Hardware Features / Support Tables
+
+[GPU and APU HW Features and Support](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/GPU%20and%20APU%20HW%20Features%20and%20Support)
