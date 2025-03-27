@@ -18,11 +18,15 @@
 
 [Pre-Processing and Pre-Analysis](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/PreProcessing%20and%20PreAnalysis)
 
-[Build FFmpeg with AMF Support](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Build%20FFmpeg%20with%20AMF%20Support)
+#### FFmpeg
 
-[AMF HW Acceleration in FFmpeg](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/FFmpeg%20and%20AMF%20HW%20Acceleration)
+- [Build FFmpeg with AMF Support](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Build%20FFmpeg%20with%20AMF%20Support)
 
-[AMF Encoder Settings and Tuning in FFmpeg](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/AMF%20Encoder%20Settings%20and%20Tuning%20in%20FFmpeg)
+- [AMF HW Acceleration in FFmpeg](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/FFmpeg%20and%20AMF%20HW%20Acceleration)
+
+- [AMF Encoder Settings and Tuning in FFmpeg](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/AMF%20Encoder%20Settings%20and%20Tuning%20in%20FFmpeg)
+
+- [Recommended FFmpeg Encoder Settings](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Recommended%20FFmpeg%20Encoder%20Settings)
 
 [AMF Encoder in VLC Media Player](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/VLC%20and%20AMF)
 
