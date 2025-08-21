@@ -1,6 +1,15 @@
 ## Driver Installation
 
 - Driver installation instructions: https://amdgpu-install.readthedocs.io/en/latest/
+
+**⚠️ Note :** There is currently a bug in the installer (25.10 driver) where AMF is not installed unless the EULA is accepted during installation.
+
+- Please add the following option while running the `amdgpu-install` script :
+
+  ```bash
+  --accept-eula
+  ```
+
 - The AMF component can be installed through the `amdgpu-install` script with the workstation ("Pro Variant") or graphics ("All-Open Variant") stack use case:
 
   ```bash
