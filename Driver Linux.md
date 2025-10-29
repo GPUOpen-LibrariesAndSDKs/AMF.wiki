@@ -1,4 +1,65 @@
-## Driver Installation
+# Driver Installation
+
+## Table of Contents
+
+- [Instructions](#instructions)
+  - [Prerequisites](#prerequisites)
+  - [AMF Installer](#amf-installer)
+- [Legacy Instructions (Driver Version < 25.20)](#legacy-instructions-driver-version--25.20)
+
+## Instructions
+
+Starting with Linux driver version 25.20, AMF is installed separately from the AMD GPU driver by using the `amf_installer_<DRIVER VERSION>.sh` script.
+
+### Prerequisites
+
+The "All-Open" stack of the AMD GPU driver needs to be installed as a prerequisite for the new AMF installer script. The "All-Open" stack uses the Radeon Vulkan (RADV) open-sourced Vulkan driver, integrated into the Mesa 3D graphics library. ROCr (ROCm Runtime for OpenCL) can be optionally installed as part of the stack.
+
+The instructions for the AMD GPU driver setup can be found here: https://amdgpu-install.readthedocs.io/en/latest/
+
+1. Example command with default options to install the DKMS kernel driver and Mesa graphics stack (OpenGL, Radeon Vulkan (RADV), and multimedia).
+
+    ```bash
+    sudo amdgpu-install -y
+    ```
+
+2. Or with additionally installing the optional ROCr for OpenCL.
+
+    ```bash
+    sudo amdgpu-install -y --opencl=rocr
+    ```
+
+### AMF Installer
+
+1. Download the .zip file containing the AMF installer script from the downloadble assets belonging to the latest AMF release version.
+
+    ```bash
+    wget https://github.com/GPUOpen-LibrariesAndSDKs/AMF/releases/download/<AMF RELEASE VERSION>/amf_installer_<DRIVER VERSION>.zip
+
+    # for example, AMF v1.5.0 for the 25.20 AMD GPU driver:
+    wget https://github.com/GPUOpen-LibrariesAndSDKs/AMF/releases/download/v1.5.0/amf_installer_25.20.zip
+    ```
+
+2. Extract the downloaded .zip file.
+
+    ```bash
+    unzip amf_installer_25.20.zip
+    ```
+
+3. Run the installer with `sudo` and then either accept the EULA when prompted or non-interactively by using the `--accept-eula` option.
+
+    ```bash
+    sudo ./amf_installer_25.20.sh
+    ```
+
+    or
+
+    ```bash
+    sudo ./amf_installer_25.20.sh --accept-eula
+    ```
+
+
+### Legacy Instructions (Driver Version < 25.20)
 
 - Driver installation instructions: https://amdgpu-install.readthedocs.io/en/latest/
 
