@@ -4,8 +4,11 @@
 
 - [Instructions](#instructions)
   - [Prerequisites](#prerequisites)
-  - [AMF Installer](#amf-installer)
-- [Legacy Instructions (Driver Version < 25.20)](#legacy-instructions-driver-version--25.20)
+  - [Install](#install)
+  - [Uninstall](#uninstall)
+- [Legacy Instructions](#legacy-instructions-driver-version--2520)
+  - [Legacy Install](#legacy-install)
+  - [Legacy Uninstall](#legacy-uninstall)
 
 ## Instructions
 
@@ -29,7 +32,7 @@ The instructions for the AMD GPU driver setup can be found here: https://amdgpu-
     sudo amdgpu-install -y --opencl=rocr
     ```
 
-### AMF Installer
+### Install
 
 1. Download the .zip file containing the AMF installer script from the downloadble assets belonging to the latest AMF release version.
 
@@ -58,8 +61,23 @@ The instructions for the AMD GPU driver setup can be found here: https://amdgpu-
     sudo ./amf_installer_25.20.sh --accept-eula
     ```
 
+### Uninstall
 
-### Legacy Instructions (Driver Version < 25.20)
+1. Run the installer script with the `--uninstall` flag.
+
+    ```bash
+    sudo ./amf_installer_25.20.sh --uninstall
+    ```
+
+2. Follow the latest instructions to uninstall the "All-Open" AMD GPU driver stack if it is no longer needed.
+
+    [Uninstalling the amdgpu stack](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-stack)
+
+3. Reboot your system.
+
+## Legacy Instructions (Driver Version < 25.20)
+
+### Legacy Install
 
 - Driver installation instructions: https://amdgpu-install.readthedocs.io/en/latest/
 
@@ -109,3 +127,20 @@ The instructions for the AMD GPU driver setup can be found here: https://amdgpu-
   | `--vulkan=amdvlk,pro` | Installs both open and PRO **Vulkan**     |
   
 - Reboot after installing
+
+### Legacy Uninstall
+
+1. To uninstall AMF and the amdgpu stack, run the `amdgpu-uninstall` script:
+
+    ```bash
+    sudo amdgpu-uninstall
+    ```
+
+2. For a complete uninstall, remove the installer package.
+   
+    ```bash
+    # Ubuntu example:
+    sudo apt-get purge amdgpu-install
+    ```
+
+3. Reboot your system.
