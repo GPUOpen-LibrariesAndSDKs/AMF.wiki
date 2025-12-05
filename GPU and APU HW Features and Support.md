@@ -18,52 +18,52 @@ AMD, the AMD Arrow logo, and combinations thereof are trademarks of Advanced Mic
 
 ## AMD GPU multimedia hardware features
 
-|       Name       |  Code name  | VCN version | Number of VCNs |  Comments   |
-| :--------------: | :---------: | :---------: | :------------: | :---------: |
-|  **Radeon RX**   |             |             |                |             |
-|     RX 53xx      |   Navi14    |   VCN 2.0   |       1        |             |
-|     RX 55xx      |   Navi14    |   VCN 2.0   |       1        |             |
-|     RX 56xx      |   Navi10    |   VCN 2.0   |       1        |             |
-|     RX 57xx      |   Navi10    |   VCN 2.0   |       1        |             |
-|     RX 63xx      |   Navi24    |   VCN 3.0   |       1        | Decode only |
-|     RX 64xx      |   Navi24    |   VCN 3.0   |       1        | Decode only |
-|     RX 65xx      |   Navi24    |   VCN 3.0   |       1        | Decode only |
-|     RX 66xx      |   Navi23    |   VCN 3.0   |       1        |             |
-|     RX 67xx      |   Navi22    |   VCN 3.0   |       1        |             |
-|     RX 68xx      |   Navi21    |   VCN 3.0   |       2        |             |
-|     RX 69xx      |   Navi21    |   VCN 3.0   |       2        |             |
-|     RX 75xx      |   Navi33    |   VCN 4.0   |       1        |             |
-|     RX 76xx      |   Navi33    |   VCN 4.0   |       1        |             |
-|     RX 77xx      |   Navi32    |   VCN 4.0   |       2        |             |
-|     RX 78xx      |   Navi32    |   VCN 4.0   |       2        |             |
-|     RX 79xx      |   Navi31    |   VCN 4.0   |       2        |             |
-|     RX 90xx      |   Navi48    |   VCN 5.0   |       1        |             |
-|  **Radeon Pro**  |             |             |                |             |
-|      V 520       |   Navi12    |   VCN 2.0   |       1        |             |
-|      W 53xx      |   Navi14    |   VCN 2.0   |       1        |             |
-|      W 55xx      |   Navi14    |   VCN 2.0   |       1        |             |
-|      W 56xx      |   Navi10    |   VCN 2.0   |       1        |             |
-|      W 57xx      |   Navi10    |   VCN 2.0   |       1        |             |
-|      V 620       |   Navi21    |   VCN 3.0   |       2        |             |
-|      W 63xx      |   Navi24    |   VCN 3.0   |       1        | Decode only |
-|      W 64xx      |   Navi24    |   VCN 3.0   |       1        | Decode only |
-|      W 65xx      |   Navi24    |   VCN 3.0   |       1        | Decode only |
-|      W 66xx      |   Navi23    |   VCN 3.0   |       1        |             |
-|      W 67xx      |   Navi22    |   VCN 3.0   |       1        |             |
-|      W 68xx      |   Navi21    |   VCN 3.0   |       2        |             |
-|      V 710       |   Navi32    |   VCN 4.0   |       2        |             |
-|      W 75xx      |   Navi33    |   VCN 4.0   |       1        |             |
-|      W 76xx      |   Navi33    |   VCN 4.0   |       1        |             |
-|      W 77xx      |   Navi32    |   VCN 4.0   |       2        |             |
-|      W 78xx      |   Navi32    |   VCN 4.0   |       2        |             |
-|      W 79xx      |   Navi31    |   VCN 4.0   |       2        |             |
-|     **APU**      |             |             |                |             |
-|    Ryzen 5xxx    |   Cezanne   |   VCN 2.0   |       1        |             |
-|    Ryzen 6xxx    |  Rembrandt  |   VCN 3.1   |       1        |             |
-|    Ryzen 7xxx    |   Raphael   |   VCN 3.1   |       1        |             |
-|    Ryzen 8xxx    |   Phoenix   |   VCN 4.0   |       1        |             |
-|   Ryzen AI 3xx   | Strix Point |   VCN 4.0   |       1        |             |
-| Ryzen AI MAX 3xx | Strix Halo  |   VCN 4.0   |       2        |             |
+|      Name      |   Code name   | VCN version | Number of VCNs |  Comments   |
+| :------------: | :-----------: | :---------: | :------------: | :---------: |
+| **Radeon RX**  |               |             |                |             |
+|    RX 53xx     |    Navi14     |   VCN 2.0   |       1        |             |
+|    RX 55xx     |    Navi14     |   VCN 2.0   |       1        |             |
+|    RX 56xx     |    Navi10     |   VCN 2.0   |       1        |             |
+|    RX 57xx     |    Navi10     |   VCN 2.0   |       1        |             |
+|    RX 63xx     |    Navi24     |   VCN 3.0   |       1        | Decode only |
+|    RX 64xx     |    Navi24     |   VCN 3.0   |       1        | Decode only |
+|    RX 65xx     |    Navi24     |   VCN 3.0   |       1        | Decode only |
+|    RX 66xx     |    Navi23     |   VCN 3.0   |       1        |             |
+|    RX 67xx     |    Navi22     |   VCN 3.0   |       1        |             |
+|    RX 68xx     |    Navi21     |   VCN 3.0   |       2        |             |
+|    RX 69xx     |    Navi21     |   VCN 3.0   |       2        |             |
+|    RX 75xx     |    Navi33     |   VCN 4.0   |       1        |             |
+|    RX 76xx     |    Navi33     |   VCN 4.0   |       1        |             |
+|    RX 77xx     |    Navi32     |   VCN 4.0   |       2        |             |
+|    RX 78xx     |    Navi32     |   VCN 4.0   |       2        |             |
+|    RX 79xx     |    Navi31     |   VCN 4.0   |       2        |             |
+|    RX 906x     |    Navi44     |   VCN 5.0   |       1        |             |
+|    RX 907x     |    Navi48     |   VCN 5.0   |       1        |             |
+| **Radeon Pro** |               |             |                |             |
+|     V 520      |    Navi12     |   VCN 2.0   |       1        |             |
+|     W 53xx     |    Navi14     |   VCN 2.0   |       1        |             |
+|     W 55xx     |    Navi14     |   VCN 2.0   |       1        |             |
+|     W 56xx     |    Navi10     |   VCN 2.0   |       1        |             |
+|     W 57xx     |    Navi10     |   VCN 2.0   |       1        |             |
+|     V 620      |    Navi21     |   VCN 3.0   |       2        |             |
+|     W 63xx     |    Navi24     |   VCN 3.0   |       1        | Decode only |
+|     W 64xx     |    Navi24     |   VCN 3.0   |       1        | Decode only |
+|     W 65xx     |    Navi24     |   VCN 3.0   |       1        | Decode only |
+|     W 66xx     |    Navi23     |   VCN 3.0   |       1        |             |
+|     W 67xx     |    Navi22     |   VCN 3.0   |       1        |             |
+|     W 68xx     |    Navi21     |   VCN 3.0   |       2        |             |
+|     V 710      |    Navi32     |   VCN 4.0   |       2        |             |
+|     W 75xx     |    Navi33     |   VCN 4.0   |       1        |             |
+|     W 76xx     |    Navi33     |   VCN 4.0   |       1        |             |
+|     W 77xx     |    Navi32     |   VCN 4.0   |       2        |             |
+|     W 78xx     |    Navi32     |   VCN 4.0   |       2        |             |
+|     W 79xx     |    Navi31     |   VCN 4.0   |       2        |             |
+|    **APU**     |               |             |                |             |
+|   Ryzen 5xxx   |    Cezanne    |   VCN 2.0   |       1        |             |
+|   Ryzen 6xxx   |   Rembrandt   |   VCN 3.1   |       1        |             |
+|   Ryzen 7xxx   |    Raphael    |   VCN 3.1   |       1        |             |
+|   Ryzen 8xxx   |    Phoenix    |   VCN 4.0   |       1        |             |
+|   Ryzen 9xxx   | Granite Ridge |   VCN 3.0   |       1        |             |
 
 ### Codecs 
 
