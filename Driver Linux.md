@@ -3,6 +3,7 @@
 ## Table of Contents
 
 - [Instructions](#instructions)
+  - [Differences in Linux Distribution](#differences-in-linux-distribution)
   - [Prerequisites](#prerequisites)
   - [Install](#install)
   - [Uninstall](#uninstall)
@@ -14,9 +15,13 @@
 
 Starting with Linux driver version 25.20, AMF is installed separately from the AMD GPU driver by using the `amf_installer_<DRIVER VERSION>.sh` script.
 
+### Differences in Linux Distribution
+
+AMF supports the latest version of Ubuntu, currently Ubuntu 25.10 (Questing Quokka). For Ubuntu 25.10, users do not need to install the base Radeon driver below as a prerequisite for installing AMF and doing so may actually cause conflicts with Radeon Vulkan (RADV) which is already included with Ubuntu 25.10.
+
 ### Prerequisites
 
-The "All-Open" stack of the AMD GPU driver needs to be installed as a prerequisite for the new AMF installer script. The "All-Open" stack uses the Radeon Vulkan (RADV) open-sourced Vulkan driver, integrated into the Mesa 3D graphics library. ROCr (ROCm Runtime for OpenCL) can be optionally installed as part of the stack.
+The "All-Open" stack of the AMD GPU driver needs to be installed as a prerequisite for the new AMF installer script. The "All-Open" stack uses the RADV open-sourced Vulkan driver, integrated into the Mesa 3D graphics library. ROCr (ROCm Runtime for OpenCL) can be optionally installed as part of the stack.
 
 The instructions for the AMD GPU driver setup can be found here: https://amdgpu-install.readthedocs.io/en/latest/
 
