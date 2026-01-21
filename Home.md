@@ -1,3 +1,9 @@
+## Development Package Installation
+
+[Linux](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Headers%20Linux)
+
+[Windows](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Headers%20Windows)
+
 ## Driver Installation
 
 [Linux](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Driver%20Linux)
