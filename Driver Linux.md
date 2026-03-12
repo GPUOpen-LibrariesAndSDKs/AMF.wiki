@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+- [Driver Support Matrix](#driver-support-matrix)
 - [Instructions](#instructions)
   - [Differences in Linux Distribution](#differences-in-linux-distribution)
   - [Prerequisites](#prerequisites)
@@ -10,6 +11,55 @@
 - [Legacy Instructions](#legacy-instructions-driver-version--2520)
   - [Legacy Install](#legacy-install)
   - [Legacy Uninstall](#legacy-uninstall)
+
+## Driver Support Matrix
+
+|      Name      |   Code name   |  Legacy Driver  | Latest driver |
+| :------------: | :-----------: | :-------------: | :-----------: |
+| **Radeon RX**  |               |                 |               |
+|    RX 53xx     |    Navi14     |     &#10004;    |               |
+|    RX 55xx     |    Navi14     |     &#10004;    |               |
+|    RX 56xx     |    Navi10     |     &#10004;    |               |
+|    RX 57xx     |    Navi10     |     &#10004;    |               |
+|    RX 63xx     |    Navi24     |     &#10004;    |               |
+|    RX 64xx     |    Navi24     |     &#10004;    |               |
+|    RX 65xx     |    Navi24     |     &#10004;    |               |
+|    RX 66xx     |    Navi23     |     &#10004;    |               |
+|    RX 67xx     |    Navi22     |     &#10004;    |               |
+|    RX 68xx     |    Navi21     |     &#10004;    |               |
+|    RX 69xx     |    Navi21     |     &#10004;    |               |
+|    RX 75xx     |    Navi33     |                 |   &#10004;    |
+|    RX 76xx     |    Navi33     |                 |   &#10004;    |
+|    RX 77xx     |    Navi32     |                 |   &#10004;    |
+|    RX 78xx     |    Navi32     |                 |   &#10004;    |
+|    RX 79xx     |    Navi31     |                 |   &#10004;    |
+|    RX 906x     |    Navi44     |                 |   &#10004;    |
+|    RX 907x     |    Navi48     |                 |   &#10004;    |
+| **Radeon Pro** |               |                 |               |
+|     V 520      |    Navi12     |     &#10004;    |               |
+|     W 53xx     |    Navi14     |     &#10004;    |               |
+|     W 55xx     |    Navi14     |     &#10004;    |               |
+|     W 56xx     |    Navi10     |     &#10004;    |               |
+|     W 57xx     |    Navi10     |     &#10004;    |               |
+|     V 620      |    Navi21     |     &#10004;    |               |
+|     W 63xx     |    Navi24     |     &#10004;    |               |
+|     W 64xx     |    Navi24     |     &#10004;    |               |
+|     W 65xx     |    Navi24     |     &#10004;    |               |
+|     W 66xx     |    Navi23     |     &#10004;    |               |
+|     W 67xx     |    Navi22     |     &#10004;    |               |
+|     W 68xx     |    Navi21     |     &#10004;    |               |
+|     V 710      |    Navi32     |                 |   &#10004;    |
+|     W 75xx     |    Navi33     |                 |   &#10004;    |
+|     W 76xx     |    Navi33     |                 |   &#10004;    |
+|     W 77xx     |    Navi32     |                 |   &#10004;    |
+|     W 78xx     |    Navi32     |                 |   &#10004;    |
+|     W 79xx     |    Navi31     |                 |   &#10004;    |
+|    **APU**     |               |                 |               |
+|   Ryzen 5xxx   |    Cezanne    |     &#10004;    |               |
+|   Ryzen 6xxx   |   Rembrandt   |     &#10004;    |               |
+|   Ryzen 7xxx   |    Raphael    |                 |   &#10004;    |
+|   Ryzen 8xxx   |    Phoenix    |                 |   &#10004;    |
+|   Ryzen 9xxx   | Granite Ridge |                 |   &#10004;    |
 
 ## Instructions
 
