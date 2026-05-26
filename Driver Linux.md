@@ -4,6 +4,7 @@
 
 - [Driver Support Matrix](#driver-support-matrix)
 - [Instructions](#instructions)
+  - [Explicit ROCm Path for AMF v1.5.2 (26.10)](#explicit-rocm-path-for-amf-v152-2610)
   - [Differences in Linux Distribution](#differences-in-linux-distribution)
   - [Prerequisites](#prerequisites)
   - [Install](#install)
@@ -64,6 +65,10 @@
 ## Instructions
 
 Starting with Linux driver version 25.20, AMF is installed separately from the AMD GPU driver by using the `amf_installer_<DRIVER VERSION>.sh` script.
+
+### Explicit ROCm Path for AMF v1.5.2 (26.10)
+
+If you are running applications that are using OpenCL inside AMF, please add the ROCm path as specified in this doc: https://www.amd.com/en/resources/support-articles/release-notes/RN-AMDGPU-UNIFIED-LINUX-26-12.html
 
 ### Differences in Linux Distribution
 
